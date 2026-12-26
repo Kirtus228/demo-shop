@@ -4,6 +4,7 @@
 /* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: P, a shop page has no thesis beyond the drop; the twenty-piece batch and the two-price suit carry the argument instead of a slogan */
 /* Hallmark · waive 37 · Literata and Golos Text carry Cyrillic; the theme's Caslon and Hanken have none · all copy on this page is Russian */
 /* Hallmark · dismissed 23 · the one indigo band is the committed surface; no other viewport-scale fill */
+/* Hallmark · answered F3 · the hero head is five words and balancing keeps "20 штук" on its own line at 1280 */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -494,6 +495,24 @@
   }
   .nav__links {
     gap: var(--space-sm);
+  }
+  .hero {
+    padding-block: var(--space-lg) var(--space-2xl);
+  }
+  .hero__inner {
+    gap: var(--space-lg);
+  }
+  .hero__text .lead {
+    margin-top: var(--space-sm);
+  }
+  .choice {
+    margin-top: var(--space-xs);
+  }
+  .offer__picked {
+    margin-top: var(--space-sm);
+  }
+  .btn {
+    margin-top: var(--space-md);
   }
   .offer {
     grid-template-columns: minmax(0, 1fr);

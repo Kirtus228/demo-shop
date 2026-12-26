@@ -3,229 +3,189 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BRN — мужской гардероб</title>
-  <meta name="description" content="Небольшие дропы мужской одежды: кардиганы, костюмы, худи. Бронь в Telegram, доставка по России.">
+  <title>BRN, мужской гардероб из Барнаула</title>
+  <meta name="description" content="Демо-каталог мужской одежды: кардиган и костюм из дропов. Бронь через Telegram, доставка по России.">
+  <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Literata:opsz,wght@7..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
 
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker__track">
-      <span>Доставка по России</span><span>Бронь в Telegram</span><span>Дропы малыми партиями</span><span>Барнаул</span>
-      <span>Доставка по России</span><span>Бронь в Telegram</span><span>Дропы малыми партиями</span><span>Барнаул</span>
-    </div>
-  </div>
-
-  <header class="header">
-    <div class="container header__inner">
-      <a class="logo" href="#top" aria-label="BRN — на главную">
-        <span class="logo__mark">BRN</span>
-        <span class="logo__sub">мужской гардероб</span>
-      </a>
-      <nav class="nav" aria-label="Основная навигация">
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="wordmark" href="#top" aria-label="BRN, на главную">BRN</a>
+      <nav class="nav__links" aria-label="Основная навигация">
         <a href="#drops">Дропы</a>
-        <a href="#how">Как заказать</a>
         <a href="#faq">Вопросы</a>
+        <a data-tg href="https://t.me/your_shop" target="_blank" rel="noopener">Telegram</a>
       </nav>
-      <a class="btn btn--ghost header__cta" data-tg href="https://t.me/your_shop" target="_blank" rel="noopener">Telegram</a>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero" aria-labelledby="hero-title">
       <div class="container hero__inner">
-        <div class="hero__copy" data-reveal>
-          <p class="kicker">Барнаул · доставка по России</p>
-          <h1>Вещи, которых не будет у всех</h1>
-          <p class="hero__sub">Небольшие дропы — по 20 штук. Кардиганы, костюмы и худи разбирают за пару дней. Цвет и размер выбираешь здесь, бронь — в Telegram.</p>
-          <div class="hero__actions">
-            <a class="btn btn--accent" href="#drops">Смотреть дропы</a>
-            <a class="btn btn--ghost" data-tg href="https://t.me/your_shop" target="_blank" rel="noopener">Забронировать в Telegram</a>
+        <div class="hero__text">
+          <h1 id="hero-title">Дроп 1: кардиган, 20 штук</h1>
+          <p class="lead">Высокий воротник, двусторонняя молния, четыре цвета. Бронь в Telegram.</p>
+        </div>
+
+        <form class="offer hero__offer" data-offer data-product="Кардиган" aria-label="Забронировать кардиган" novalidate>
+          <figure class="offer__figure">
+            <div class="offer__media" data-slot="cardigan" data-alt="Тёмно-синий кардиган крупной вязки на вешалке">
+              <img src="img/cardigan.jpg" alt="Тёмно-синий кардиган крупной вязки на деревянной вешалке" width="686" height="820" fetchpriority="high">
+            </div>
+          </figure>
+
+          <div class="offer__body">
+            <p class="offer__price"><span class="num">4&nbsp;990</span>&nbsp;₽</p>
+
+            <fieldset class="choice">
+              <legend class="choice__legend">Цвет</legend>
+              <div class="choice__row">
+                <input type="radio" name="cardigan-color" id="cc-navy" value="тёмно-синий" data-color data-color-name="тёмно-синий" checked>
+                <label class="swatch sw--navy" for="cc-navy"><span class="visually-hidden">Тёмно-синий</span></label>
+                <input type="radio" name="cardigan-color" id="cc-caramel" value="карамель" data-color data-color-name="карамель">
+                <label class="swatch sw--caramel" for="cc-caramel"><span class="visually-hidden">Карамель</span></label>
+                <input type="radio" name="cardigan-color" id="cc-beige" value="бежевый" data-color data-color-name="бежевый">
+                <label class="swatch sw--beige" for="cc-beige"><span class="visually-hidden">Бежевый</span></label>
+                <input type="radio" name="cardigan-color" id="cc-chocolate" value="шоколад" data-color data-color-name="шоколад">
+                <label class="swatch sw--chocolate" for="cc-chocolate"><span class="visually-hidden">Шоколад</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="choice">
+              <legend class="choice__legend">Размер</legend>
+              <div class="choice__row">
+                <input type="radio" name="cardigan-size" id="csz-s" value="S" data-size>
+                <label class="size-chip" for="csz-s">S</label>
+                <input type="radio" name="cardigan-size" id="csz-m" value="M" data-size checked>
+                <label class="size-chip" for="csz-m">M</label>
+                <input type="radio" name="cardigan-size" id="csz-l" value="L" data-size>
+                <label class="size-chip" for="csz-l">L</label>
+                <input type="radio" name="cardigan-size" id="csz-xl" value="XL" data-size>
+                <label class="size-chip" for="csz-xl">XL</label>
+              </div>
+            </fieldset>
+
+            <p class="offer__picked" aria-live="polite"><span data-color-label>тёмно-синий</span>, размер <span data-size-label>M</span></p>
+            <a class="btn" data-order href="https://t.me/your_shop" target="_blank" rel="noopener">Забронировать</a>
+            <p class="offer__note">Бронь после предоплаты.</p>
           </div>
-        </div>
-        <div class="hero__media" data-reveal>
-          <img src="img/hero.jpg" alt="Молодой человек в тёмно-синем кардигане крупной вязки" width="686" height="820">
-          <span class="hero__badge">Drop #1 · Кардиган · 4 990 ₽</span>
-        </div>
+        </form>
       </div>
     </section>
 
-    <section class="strip" aria-label="Коротко о магазине">
-      <div class="container strip__inner">
-        <div class="strip__item"><strong>20 штук</strong><span>в каждом дропе</span></div>
-        <div class="strip__item"><strong>По всей России</strong><span>доставка и отправка</span></div>
-        <div class="strip__item"><strong>Видеозвонок</strong><span>если есть сомнения</span></div>
-      </div>
-    </section>
-
-    <section class="drops" id="drops">
+    <section class="facts" aria-labelledby="facts-title">
       <div class="container">
-        <div class="section-head" data-reveal>
-          <h2>Сейчас в наличии</h2>
-          <p class="section-note">Выбери цвет и размер — кнопка «Забронировать» скопирует готовое сообщение и откроет чат в Telegram.</p>
+        <h2 id="facts-title">Партия, бронь, доставка</h2>
+        <dl class="rows">
+          <div class="row">
+            <dt>Размер партии</dt>
+            <dd>20 штук</dd>
+          </div>
+          <div class="row">
+            <dt>Размеры</dt>
+            <dd>S, M, L, XL</dd>
+          </div>
+          <div class="row">
+            <dt>Бронь</dt>
+            <dd>после предоплаты</dd>
+          </div>
+          <div class="row">
+            <dt>Доставка</dt>
+            <dd>по всей России</dd>
+          </div>
+          <div class="row">
+            <dt>Сомнения</dt>
+            <dd>видеозвонок в Telegram</dd>
+          </div>
+          <div class="row">
+            <dt>Забрать</dt>
+            <dd>в Барнауле</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="drop" id="drops" aria-labelledby="suit-title">
+      <div class="container split">
+        <div class="split__text" data-offer data-product="Костюм">
+          <h2 id="suit-title">Второй дроп: костюм</h2>
+          <p class="lead">Худи на молнии и широкие брюки, три цвета.</p>
+
+          <div class="prices">
+            <p class="price"><span class="num">6&nbsp;990</span>&nbsp;₽</p>
+            <p class="price-note">Два костюма: <span class="num">12&nbsp;990</span>&nbsp;₽</p>
+          </div>
+
+          <fieldset class="choice">
+            <legend class="choice__legend">Цвет</legend>
+            <div class="choice__row">
+              <input type="radio" name="suit-color" id="sc-brown" value="коричневый" data-color data-color-name="коричневый" checked>
+              <label class="swatch sw--brown" for="sc-brown"><span class="visually-hidden">Коричневый</span></label>
+              <input type="radio" name="suit-color" id="sc-grey" value="серый" data-color data-color-name="серый">
+              <label class="swatch sw--grey" for="sc-grey"><span class="visually-hidden">Серый</span></label>
+              <input type="radio" name="suit-color" id="sc-navy" value="тёмно-синий" data-color data-color-name="тёмно-синий">
+              <label class="swatch sw--navy" for="sc-navy"><span class="visually-hidden">Тёмно-синий</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="choice">
+            <legend class="choice__legend">Размер</legend>
+            <div class="choice__row">
+              <input type="radio" name="suit-size" id="ssz-s" value="S" data-size>
+              <label class="size-chip" for="ssz-s">S</label>
+              <input type="radio" name="suit-size" id="ssz-m" value="M" data-size checked>
+              <label class="size-chip" for="ssz-m">M</label>
+              <input type="radio" name="suit-size" id="ssz-l" value="L" data-size>
+              <label class="size-chip" for="ssz-l">L</label>
+              <input type="radio" name="suit-size" id="ssz-xl" value="XL" data-size>
+              <label class="size-chip" for="ssz-xl">XL</label>
+            </div>
+          </fieldset>
+
+          <p class="offer__picked" aria-live="polite"><span data-color-label>коричневый</span>, размер <span data-size-label>M</span></p>
+          <a class="link" data-order href="https://t.me/your_shop" target="_blank" rel="noopener">Забронировать в Telegram</a>
         </div>
 
-        <div class="drops-grid">
+        <figure class="drop__media" data-slot="suit" data-alt="Костюм: худи на молнии и широкие брюки, вид от шеи до щиколоток">
+          <img src="img/suit.jpg" alt="Коричневый костюм: худи на молнии и широкие брюки" width="686" height="820" loading="lazy">
+        </figure>
+      </div>
+    </section>
 
-          <article class="card" data-product="Кардиган" data-reveal>
-            <div class="card__media">
-              <img src="img/cardigan.jpg" alt="Тёмно-синий кардиган крупной вязки на вешалке" loading="lazy" width="686" height="820">
-              <span class="card__badge">Drop #1</span>
-            </div>
-            <div class="card__body">
-              <div class="card__top">
-                <h3>Кардиган</h3>
-                <span class="card__price">4 990 ₽</span>
-              </div>
-              <p class="card__desc">Высокий воротник, двусторонняя молния, кожаный бегунок. Свободная посадка — и поверх футболки, и под пальто.</p>
-              <div class="card__row">
-                <span class="card__label">Цвет</span>
-                <div class="swatches" role="group" aria-label="Цвет кардигана">
-                  <button class="swatch is-active" type="button" data-color="тёмно-синий" style="--sw:#1e2a3d" aria-label="Тёмно-синий"></button>
-                  <button class="swatch" type="button" data-color="карамель" style="--sw:#a9743b" aria-label="Карамель"></button>
-                  <button class="swatch" type="button" data-color="бежевый" style="--sw:#cdb79c" aria-label="Бежевый"></button>
-                  <button class="swatch" type="button" data-color="шоколад" style="--sw:#4a3327" aria-label="Шоколад"></button>
-                </div>
-              </div>
-              <div class="card__row">
-                <span class="card__label">Размер</span>
-                <div class="sizes" role="group" aria-label="Размер кардигана">
-                  <button class="size" type="button">S</button>
-                  <button class="size is-active" type="button">M</button>
-                  <button class="size" type="button">L</button>
-                  <button class="size" type="button">XL</button>
-                </div>
-              </div>
-              <button class="btn btn--accent card__order" type="button">Забронировать</button>
-              <p class="card__note">Не знаешь размер — напиши рост и вес, подскажем.</p>
-            </div>
-          </article>
-
-          <article class="card" data-product="Костюм" data-reveal>
-            <div class="card__media">
-              <img src="img/suit.jpg" alt="Костюм: худи на молнии и широкие брюки в коричневых тонах" loading="lazy" width="686" height="820">
-              <span class="card__badge">Drop #2</span>
-            </div>
-            <div class="card__body">
-              <div class="card__top">
-                <h3>Костюм</h3>
-                <span class="card__price">6 990 ₽</span>
-              </div>
-              <p class="card__desc">Худи на молнии и широкие брюки. Светлый кант по капюшону и рукавам. Для него, для неё или сразу на двоих.</p>
-              <div class="card__row">
-                <span class="card__label">Цвет</span>
-                <div class="swatches" role="group" aria-label="Цвет костюма">
-                  <button class="swatch is-active" type="button" data-color="коричневый" style="--sw:#6f4a33" aria-label="Коричневый"></button>
-                  <button class="swatch" type="button" data-color="серый" style="--sw:#86847e" aria-label="Серый"></button>
-                  <button class="swatch" type="button" data-color="тёмно-синий" style="--sw:#1e2a3d" aria-label="Тёмно-синий"></button>
-                </div>
-              </div>
-              <div class="card__row">
-                <span class="card__label">Размер</span>
-                <div class="sizes" role="group" aria-label="Размер костюма">
-                  <button class="size" type="button">S</button>
-                  <button class="size is-active" type="button">M</button>
-                  <button class="size" type="button">L</button>
-                  <button class="size" type="button">XL</button>
-                </div>
-              </div>
-              <button class="btn btn--accent card__order" type="button">Забронировать</button>
-              <p class="card__note">Не знаешь размер — напиши рост и вес, подскажем.</p>
-            </div>
-          </article>
-
-          <article class="card" data-product="Худи" data-reveal>
-            <div class="card__media">
-              <img src="img/hoodie-plain.jpg" alt="Тёмно-коричневое худи с капюшоном" loading="lazy" width="686" height="820">
-              <span class="card__badge">Drop #3</span>
-            </div>
-            <div class="card__body">
-              <div class="card__top">
-                <h3>Худи</h3>
-                <span class="card__price">3 990 ₽</span>
-              </div>
-              <p class="card__desc">Плотный футер, спущенное плечо, глубокий капюшон. Носится с чем угодно.</p>
-              <div class="card__row">
-                <span class="card__label">Цвет</span>
-                <div class="swatches" role="group" aria-label="Цвет худи">
-                  <button class="swatch is-active" type="button" data-color="шоколад" style="--sw:#4a3327" aria-label="Шоколад"></button>
-                  <button class="swatch" type="button" data-color="графит" style="--sw:#2b2b2e" aria-label="Графит"></button>
-                  <button class="swatch" type="button" data-color="молочный" style="--sw:#e4dccd" aria-label="Молочный"></button>
-                </div>
-              </div>
-              <div class="card__row">
-                <span class="card__label">Размер</span>
-                <div class="sizes" role="group" aria-label="Размер худи">
-                  <button class="size" type="button">S</button>
-                  <button class="size is-active" type="button">M</button>
-                  <button class="size" type="button">L</button>
-                  <button class="size" type="button">XL</button>
-                </div>
-              </div>
-              <button class="btn btn--accent card__order" type="button">Забронировать</button>
-              <p class="card__note">Не знаешь размер — напиши рост и вес, подскажем.</p>
-            </div>
-          </article>
-
+    <section class="band" aria-labelledby="size-title">
+      <div class="container band__inner">
+        <h2 id="size-title">Не знаешь размер?</h2>
+        <div class="band__side">
+          <p>Напиши рост и вес, подберём размер в Telegram.</p>
+          <a class="band__link" data-tg href="https://t.me/your_shop" target="_blank" rel="noopener">Спросить в Telegram</a>
         </div>
       </div>
     </section>
 
-    <section class="how" id="how">
-      <div class="container">
-        <h2 data-reveal>Как заказать</h2>
-        <div class="how-grid">
-          <div class="step" data-reveal>
-            <span class="step__num">01</span>
-            <h3>Выбери вещь</h3>
-            <p>Цвет и размер — прямо на странице. Если сомневаешься в размере, это нормально: подскажем по росту и весу.</p>
-          </div>
-          <div class="step" data-reveal>
-            <span class="step__num">02</span>
-            <h3>Напиши в Telegram</h3>
-            <p>Кнопка «Забронировать» копирует готовое сообщение — остаётся вставить его в чат с менеджером.</p>
-          </div>
-          <div class="step" data-reveal>
-            <span class="step__num">03</span>
-            <h3>Подтверди бронь</h3>
-            <p>Бронь после предоплаты. Способ оплаты и доставку согласуем в переписке, отправим по всей России.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="container">
-      <div class="size-help" data-reveal>
-        <div>
-          <h2>Не знаешь свой размер?</h2>
-          <p>Напиши в Telegram рост и вес — подберём размер S–XL, чтобы вещь села как надо.</p>
-        </div>
-        <a class="btn btn--light" data-tg href="https://t.me/your_shop" target="_blank" rel="noopener">Спросить в Telegram</a>
-      </div>
-    </section>
-
-    <section class="faq" id="faq">
+    <section class="faq" id="faq" aria-labelledby="faq-title">
       <div class="container faq__inner">
-        <h2 data-reveal>Вопросы</h2>
-        <div class="faq__list" data-reveal>
+        <h2 id="faq-title">Вопросы</h2>
+        <div class="faq__list">
           <details>
             <summary>Как забронировать вещь?</summary>
-            <p>Выбери цвет и размер, нажми «Забронировать» — готовое сообщение скопируется, а чат в Telegram откроется сам. Вставь сообщение и жди ответ менеджера.</p>
+            <p>Нажми «Забронировать» на карточке. Откроется чат в Telegram с готовым сообщением, менеджер подтвердит наличие.</p>
           </details>
           <details>
             <summary>Как оплатить?</summary>
-            <p>Бронь после предоплаты. Способ оплаты и доставку подтверждаем в переписке.</p>
+            <p>Бронь после предоплаты. Способ оплаты пришлют в Telegram.</p>
           </details>
           <details>
             <summary>Доставка по России есть?</summary>
-            <p>Да, отправляем по всей России. Срок и стоимость доставки скажем при заказе.</p>
+            <p>Да, отправляем по всей России. Срок и стоимость назовут при заказе.</p>
           </details>
           <details>
             <summary>Можно посмотреть вживую?</summary>
-            <p>Если вы в Барнауле — подскажем адрес и часы работы в Telegram. Если есть сомнения, можно созвониться по видеосвязи.</p>
+            <p>Если ты в Барнауле, подскажем адрес и часы работы в Telegram. Если сомневаешься, можно созвониться по видеосвязи.</p>
           </details>
         </div>
       </div>
@@ -233,21 +193,21 @@
   </main>
 
   <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <span class="logo__mark">BRN</span>
-        <p>Демо-страница магазина мужской одежды. Пример работы: каталог дропов с бронированием через Telegram. Товары и цены — для примера.</p>
-      </div>
-      <div class="footer__links">
-        <a data-tg href="https://t.me/your_shop" target="_blank" rel="noopener">Написать в Telegram</a>
-        <a href="#drops">Дропы</a>
-        <a href="#how">Как заказать</a>
+    <div class="container">
+      <a class="footer__mark" href="#top" aria-label="BRN, наверх">BRN</a>
+      <div class="footer__cols">
+        <nav class="footer__links" aria-label="Навигация в подвале">
+          <a href="#drops">Дропы</a>
+          <a href="#faq">Вопросы</a>
+          <a data-tg href="https://t.me/your_shop" target="_blank" rel="noopener">Telegram</a>
+        </nav>
+        <p class="footer__note">Демо-страница. Пример работы: каталог дропов с бронированием через Telegram. Товары и цены для примера.</p>
       </div>
     </div>
   </footer>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
   <script src="script.js"></script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
 </body>
 </html>
